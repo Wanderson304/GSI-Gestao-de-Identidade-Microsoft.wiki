@@ -40,4 +40,8 @@
 [Curso OpenLDAP - serviço de autenticação centralizada](https://www.youtube.com/watch?v=CYb7L-HQnCs) <br>
 [LDAP Server - LDAP Account Manager - Ubuntu Server 18.04](https://www.youtube.com/watch?v=7BoD1pC-_LM) <br>
 
+**Outros**
+
+[IdentityServer4](https://www.youtube.com/watch?v=RSEBOHG5T30&list=PLacsskp9CQhKv1_G0_Aidb-ey_1VMyBsh) <br>
+
 
