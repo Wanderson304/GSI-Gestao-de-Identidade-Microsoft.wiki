@@ -43,6 +43,7 @@
 
 [01 - O que é LDAP? OpenLDAP? AUTENTICAÇÃO com LDAP?](https://www.youtube.com/watch?v=l8BwMlPRMF8) <br>
 [02 - Configurando SERVIDOR LDAP com AUTENTICAÇÃO do ZERO | OPENLDAP](https://www.youtube.com/watch?v=uaxGJs48nSY) <br>
+[03 - How to configure LDAP Server Client in RHEL 7 O S](https://www.youtube.com/watch?v=aDAN9Yghp9g) <br>
 
 **Outros**
 
