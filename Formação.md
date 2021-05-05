@@ -5,7 +5,8 @@
 1.2 - [Webinar - Gestão de Identidade & Perfilamento de Acesso](https://www.youtube.com/watch?v=EXcIST94JzI) <br>
 2 - [Identity & Access Management - Azure Active Directory - 2020](https://www.udemy.com/course/identity-access-management-azure-active-directory-2020/) <br>
 3 - [Identity & Access Management-Learn LDAP, SAML, OAuth, OPENID](https://www.udemy.com/course/identity-access-management-learn-oauth-openidsaml-ldap/) <br>
-[Use External Identity Providers (such as Facebook & Google) with Azure AD/Web Apps](https://www.youtube.com/watch?v=t6b5qBLls10) <br>
+4 - [Use External Identity Providers (such as Facebook & Google) with Azure AD/Web Apps](https://www.youtube.com/watch?v=t6b5qBLls10) <br>
+5 - [Identity Federation using Microsoft ADFS And Azure AD](https://www.udemy.com/course/identity-federation-using-microsoft-adfs-and-azure-ad/) - **TOP** <br>
 
 **Sing-On** <br>
 
