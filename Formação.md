@@ -10,6 +10,7 @@
 
 **Sing-On** <br>
 
+[SAML & Azure AD | Demo with Drop Box | Azure AD Gallery Application | Setup SAML authentication](https://www.youtube.com/watch?v=VBovU1JucO0&t=1s) <br>
 [Webinar Wednesday Azure AD Connect and Single Sign On Options](https://www.youtube.com/watch?v=MY2q0nDW3Fc) <br>
 [Azure Active Directory Seamless Single Sign-On with Salesforce](https://www.youtube.com/watch?v=sTBfRVSg82o) <br>
 [https://www.youtube.com/watch?v=3eMEDnWtgZw](https://www.youtube.com/watch?v=3eMEDnWtgZw) <br>
