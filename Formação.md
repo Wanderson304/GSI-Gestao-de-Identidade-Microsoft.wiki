@@ -32,7 +32,7 @@
 
 **LDAP** <br>
 
-[Active Directory Integration with LDAP](https://www.youtube.com/watch?v=DQKvNpHBvO0) <br>
+[Active Directory Integration with LDAP](https://www.youtube.com/watch?v=DQKvNpHBvO0) ... <br>
 [Servicenow Integration - LDAP Integration in ServiceNow (Step by Step Demonstration)](https://www.youtube.com/watch?v=abEcWfY3kPw) <br>
 [What is LDAP and Active Directory ? How LDAP works and what is the structure of LDAP/AD?](https://www.youtube.com/watch?v=0FwOcZNjjQA) <br>
 
