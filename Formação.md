@@ -38,6 +38,8 @@
 
 **OpenLDAP**
 
+[Doc OpenLDAP ](https://www.openldap.org/doc/) <br>
+
 [Webinar Online e Gratuito Escola Linux - OpenLDAP - serviço de autenticação centralizada](https://www.youtube.com/watch?v=CYb7L-HQnCs&t=2209s) <br>
 [Instalación OpenLdap en Ubuntu 19 10 + LDAP account manager (2020)](https://www.youtube.com/watch?v=JN25YJ11AtY) <br>
 [Curso OpenLDAP](https://www.youtube.com/watch?v=EAXgL6xESl0&list=PLQ7gVTPc8KmhL9tTPCRsWn6NbJjt3Lgbi) <br>
