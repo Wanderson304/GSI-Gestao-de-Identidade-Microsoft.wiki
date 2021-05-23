@@ -50,6 +50,7 @@
 [02 - Configurando SERVIDOR LDAP com AUTENTICAÇÃO do ZERO | OPENLDAP](https://www.youtube.com/watch?v=uaxGJs48nSY) <br>
 [03 - How to configure LDAP Server Client in RHEL 7 O S](https://www.youtube.com/watch?v=aDAN9Yghp9g) <br>
 
+[Aprenda a Gerenciar Diretórios com openLDAP em Linux](https://www.udemy.com/course/linux-openldap/) <br>
 **Outros**
 
 [IdentityServer4](https://www.youtube.com/watch?v=RSEBOHG5T30&list=PLacsskp9CQhKv1_G0_Aidb-ey_1VMyBsh) <br>
