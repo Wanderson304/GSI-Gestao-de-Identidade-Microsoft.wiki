@@ -24,7 +24,7 @@
 
 **SAML**
 
-[Using External Identities with Azure AD and SAML for B2B Apps](https://www.youtube.com/watch?v=7waiCeg8AZ4) <br>
+[Using External Identities with Azure AD and SAML for B2B Apps](https://www.youtube.com/watch?v=7waiCeg8AZ4) - **Top**<br>
 [How to troubleshoot SAML SSO with Azure Active Directory](https://www.youtube.com/watch?v=poQCJK0WPUk) <br>
 [How to Configure SAML with Microsoft Azure Active Directory within DX SaaS](https://www.youtube.com/watch?v=Xi5Kpgd4Ttg) <br>
 [SAML & Azure AD | Demo with Drop Box | Azure AD Gallery Application | Setup SAML authentication](https://www.youtube.com/watch?v=VBovU1JucO0) <br>
