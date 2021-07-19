@@ -22,6 +22,16 @@
 [Connect AWS SSO to an On-Premises Active Directory | AWS SSO - Part 2](https://www.youtube.com/watch?v=kSxHAuSD6ws&list=PLVOdqXbCs7bX80zJG-cDU21yN1klL9Qxm&index=9) <br>
 [Azure Active Directory with AWS SSO | AWS Single Sign-On - Part 3](https://www.youtube.com/watch?v=IktAr8sHlc4&list=PLVOdqXbCs7bX80zJG-cDU21yN1klL9Qxm&index=10) <br>
 
+**OAuth2**
+
+[OAuth2 Authentication | Ismael Gomes | Papo Reto | T3E35](https://www.youtube.com/watch?v=a2Zqv7ca6OI) <br>
+[Oauth - Fazendo integração Oauth com Facebook](https://www.youtube.com/watch?v=E1pWTwjCUQw) <br>
+[IdentityServer4 - Melhores práticas atuais do OAuth 2.0](https://www.youtube.com/watch?v=Brruo1SLtL0) <br>
+
+**OpenID Connect**
+
+[IdentityServer4](https://www.youtube.com/watch?v=RSEBOHG5T30&list=PLacsskp9CQhKv1_G0_Aidb-ey_1VMyBsh) <br>
+
 **SAML**
 
 [Using External Identities with Azure AD and SAML for B2B Apps](https://www.youtube.com/watch?v=7waiCeg8AZ4) - **Top**<br>
@@ -38,7 +48,7 @@
 
 **OpenLDAP**
 
-[Doc OpenLDAP ](https://www.openldap.org/doc/) <br>
+[Doc OpenLDAP ](https://www.openldap.org/doc/)<br>
 
 [Webinar Online e Gratuito Escola Linux - OpenLDAP - serviço de autenticação centralizada](https://www.youtube.com/watch?v=CYb7L-HQnCs&t=2209s) - OK <br>
 [Instalación OpenLdap en Ubuntu 19 10 + LDAP account manager (2020)](https://www.youtube.com/watch?v=JN25YJ11AtY) - OK <br>
