@@ -71,4 +71,4 @@
 
 [IdentityServer4](https://www.youtube.com/watch?v=RSEBOHG5T30&list=PLacsskp9CQhKv1_G0_Aidb-ey_1VMyBsh) <br>
 [Ferramenta Saml-tracer](https://chrome.google.com/webstore/detail/saml-tracer/mpdajninpobndbfcldcmbpnnbhibjmch) - Analisa arquivo SAML <br>
-[Configurar um provedor SAML 2.0 para portais - Microsoft](https://docs.microsoft.com/pt-br/powerapps/maker/portals/configure/configure-saml2-provider) <br>
+
