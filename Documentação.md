@@ -6,3 +6,7 @@
 [Doc Login único](https://docs.microsoft.com/pt-br/azure/active-directory/manage-apps/plan-sso-deployment) - **Muito importante**<br>
 [Eoc Configurar um provedor SAML 2.0 para portais - Microsoft](https://docs.microsoft.com/pt-br/powerapps/maker/portals/configure/configure-saml2-provider) <br>
 [Documentação sobre as Identidades Externas](https://docs.microsoft.com/pt-br/azure/active-directory/external-identities/) <br>
+
+**Outros**
+
+[Configuring ADFS for Office 365: A Step-By-Step Guide](https://www.youtube.com/watch?v=yadLYc8kpRU) <br>
