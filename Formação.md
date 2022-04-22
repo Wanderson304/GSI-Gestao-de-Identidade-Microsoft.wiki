@@ -23,6 +23,8 @@
 [Connect AWS SSO to an On-Premises Active Directory | AWS SSO - Part 2](https://www.youtube.com/watch?v=kSxHAuSD6ws&list=PLVOdqXbCs7bX80zJG-cDU21yN1klL9Qxm&index=9) <br>
 [Azure Active Directory with AWS SSO | AWS Single Sign-On - Part 3](https://www.youtube.com/watch?v=IktAr8sHlc4&list=PLVOdqXbCs7bX80zJG-cDU21yN1klL9Qxm&index=10) <br>
 
+[**Exemplo de SSO com Dekbee**](https://developers.deskbee.io/single-sign-on-sso/azure-ad) <br>
+
 **OAuth2**
 
 [Site oauth](https://oauth.net/2/) <br>
