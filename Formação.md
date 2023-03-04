@@ -10,6 +10,8 @@
 4 - [Use External Identity Providers (such as Facebook & Google) with Azure AD/Web Apps](https://www.youtube.com/watch?v=t6b5qBLls10) - OK <br>
 5 - [Identity Federation using Microsoft ADFS And Azure AD](https://www.udemy.com/course/identity-federation-using-microsoft-adfs-and-azure-ad/) - **TOP** <br>
 
+Associado a [Azure AD Connect](https://github.com/Wanderson304/Azure-Geral/wiki/Azure-AD-Connect)
+
 **Sing-On** <br>
 
 [SAML & Azure AD | Demo with Drop Box | Azure AD Gallery Application | Setup SAML authentication](https://www.youtube.com/watch?v=VBovU1JucO0&t=1s) - OK <br>
