@@ -72,6 +72,7 @@ Associado a [Azure AD Connect](https://github.com/Wanderson304/Azure-Geral/wiki/
 [1 - Aprenda a Gerenciar Diretórios com openLDAP em Linux](https://www.udemy.com/course/linux-openldap/) <br>
 [2 - Administrando LDAP com LDAP Account Manager](https://cooperati.com.br/2012/02/administrando-ldap-com-ldap-account-manager/) <br>
 [3 - Laboratórios de Serviços de Rede - Linux Debian 10 | Videoaula 15 - LDAP ACCOUNT MANAGER](https://www.youtube.com/watch?v=ZOkAiUv0nwU) <br>
+[4 - Aprenda a Gerenciar Diretórios com openLDAP em Linux](https://www.udemy.com/course/linux-openldap/) <br>
 
 [Doc LDAP Account Manager](https://www.ldap-account-manager.org/static/doc/manual-onePage/index.html) <br>
 
