@@ -54,36 +54,3 @@ Associado a[Keycloak](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-G
 [Servicenow Integration - LDAP Integration in ServiceNow (Step by Step Demonstration)](https://www.youtube.com/watch?v=abEcWfY3kPw) <br>
 [What is LDAP and Active Directory ? How LDAP works and what is the structure of LDAP/AD?](https://www.youtube.com/watch?v=0FwOcZNjjQA) <br>
 
-**OpenLDAP**
-
-[Doc OpenLDAP ](https://www.openldap.org/doc/)<br>
-
-[Webinar Online e Gratuito Escola Linux - OpenLDAP - serviço de autenticação centralizada](https://www.youtube.com/watch?v=CYb7L-HQnCs&t=2209s) - OK <br>
-[Instalación OpenLdap en Ubuntu 19 10 + LDAP account manager (2020)](https://www.youtube.com/watch?v=JN25YJ11AtY) - OK <br>
-[Instalación cliente Ldap en Ubuntu 20 04 (2020)](https://www.youtube.com/watch?v=dQKCvkbgUwg) - OK <br>
-
-[Curso OpenLDAP](https://www.youtube.com/watch?v=EAXgL6xESl0&list=PLQ7gVTPc8KmhL9tTPCRsWn6NbJjt3Lgbi) <br>
-[Curso OpenLDAP - serviço de autenticação centralizada](https://www.youtube.com/watch?v=CYb7L-HQnCs) <br>
-[LDAP Server - LDAP Account Manager - Ubuntu Server 18.04](https://www.youtube.com/watch?v=7BoD1pC-_LM) <br>
-
-[01 - O que é LDAP? OpenLDAP? AUTENTICAÇÃO com LDAP?](https://www.youtube.com/watch?v=l8BwMlPRMF8) <br>
-[02 - Configurando SERVIDOR LDAP com AUTENTICAÇÃO do ZERO | OPENLDAP](https://www.youtube.com/watch?v=uaxGJs48nSY) <br>
-[04 - How to configure LDAP Server Client in RHEL 7 O S](https://www.youtube.com/watch?v=aDAN9Yghp9g) <br>
-
-
-[1 - Aprenda a Gerenciar Diretórios com openLDAP em Linux](https://www.udemy.com/course/linux-openldap/) <br>
-[2 - Administrando LDAP com LDAP Account Manager](https://cooperati.com.br/2012/02/administrando-ldap-com-ldap-account-manager/) <br>
-[3 - Laboratórios de Serviços de Rede - Linux Debian 10 | Videoaula 15 - LDAP ACCOUNT MANAGER](https://www.youtube.com/watch?v=ZOkAiUv0nwU) <br>
-[4 - Aprenda a Gerenciar Diretórios com openLDAP em Linux](https://www.udemy.com/course/linux-openldap/) <br>
-
-[Doc LDAP Account Manager](https://www.ldap-account-manager.org/static/doc/manual-onePage/index.html) <br>
-
-**Outros**
-
-[Artigo Identity Server](https://balta.io/artigos/identity-server) <br>
-[IdentityServer4](https://www.youtube.com/watch?v=RSEBOHG5T30&list=PLacsskp9CQhKv1_G0_Aidb-ey_1VMyBsh) <br>
-[Ferramenta Saml-tracer](https://chrome.google.com/webstore/detail/saml-tracer/mpdajninpobndbfcldcmbpnnbhibjmch) - Analisa arquivo SAML <br>
-[Ferramentas de SAM](https://chrome.google.com/webstore/detail/saml-tracer/mpdajninpobndbfcldcmbpnnbhibjmch/related) <BR>
-[IAM Tech Day 2021](https://www.youtube.com/watch?v=WohpmLrnw8A&list=PLXU6pSQWLLkZYK_HIOfEWFU972kF1NQBB) <br>
-[Você sabe a diferença? IAM x PAM](https://www.rationale.com.br/voce-sabe-a-diferenca-iam-x-pam/) <br>
-
