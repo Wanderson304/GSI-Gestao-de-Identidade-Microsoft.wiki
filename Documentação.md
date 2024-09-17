@@ -7,7 +7,6 @@
 [Doc gerenciando identidade híbrida](https://docs.microsoft.com/pt-br/azure/active-directory/hybrid/) - **Muito importante**<br>
 [Doc Login único](https://docs.microsoft.com/pt-br/azure/active-directory/manage-apps/plan-sso-deployment) - **Muito importante**<br>
 [Eoc Configurar um provedor SAML 2.0 para portais - Microsoft](https://docs.microsoft.com/pt-br/powerapps/maker/portals/configure/configure-saml2-provider) <br>
-[Documentação sobre as Identidades Externas](https://docs.microsoft.com/pt-br/azure/active-directory/external-identities/) <br>
 [Documentação de autenticação do Azure Active Directory](https://docs.microsoft.com/pt-br/azure/active-directory/authentication/) <br>
 
 **Outros**
