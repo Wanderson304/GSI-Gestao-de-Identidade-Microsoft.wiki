@@ -3,6 +3,11 @@
 [Doc identidade e acesso Microaoft](https://learn.microsoft.com/pt-br/windows-server/identity/identity-and-access) <br>
 [Doc Autenticação do OpenID Connect com a ID do Microsoft Entra](https://learn.microsoft.com/pt-br/entra/architecture/auth-oidc) <br>
 
+Associado a [Azure AD Connect](https://github.com/Wanderson304/Azure-Geral/wiki/Azure-AD-Connect) <br>
+Associado a [Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.-0-Forma%C3%A7%C3%A3o---Office-365) <br>
+Associado a [Azure Entra ID](https://github.com/Wanderson304/Azure-Geral/wiki/Azure-Entra-ID) <br>
+Associado a [Keycloak](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Geral/wiki/Keycloak) <br>
+
 1.0 - [Webinar - Gerenciamento de Identidade e Acesso Privilegiad](https://www.youtube.com/watch?v=CqvJcTvhCBw) - OK<br>
 1.2 - [Webinar - Gestão de Identidade & Perfilamento de Acesso](https://www.youtube.com/watch?v=EXcIST94JzI) - OK <br>
 2.2 - [AZ-104: gerenciar identidades e a governança no Azure](https://docs.microsoft.com/pt-br/learn/paths/az-104-manage-identities-governance/) - [PAREI AQUI](https://learn.microsoft.com/pt-br/training/modules/understand-azure-active-directory/) - ... <br>
@@ -12,10 +17,6 @@
 4 - [Use External Identity Providers (such as Facebook & Google) with Azure AD/Web Apps](https://www.youtube.com/watch?v=t6b5qBLls10) - OK <br>
 5 - [Identity Federation using Microsoft ADFS And Azure AD](https://www.udemy.com/course/identity-federation-using-microsoft-adfs-and-azure-ad/) - **TOP** <br>
 6 - [Plano de carreira do Administrador de Identidade e Acesso – Coleção oficial do Microsoft Learn](https://learn.microsoft.com/pt-br/collections/50nrt208gwzoxw) - [[ Oficial Microsoft ]]<br>
-
-Associado a [Azure AD Connect](https://github.com/Wanderson304/Azure-Geral/wiki/Azure-AD-Connect) <br>
-Associado a [Azure Entra ID](https://github.com/Wanderson304/Azure-Geral/wiki/Azure-Entra-ID) <br>
-Associado a [Keycloak](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Geral/wiki/Keycloak) <br>
 
 **Sing-On** <br>
 
