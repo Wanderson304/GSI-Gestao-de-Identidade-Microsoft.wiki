@@ -3,6 +3,7 @@
 [Documentação sobre as Identidades Externas](https://docs.microsoft.com/pt-br/azure/active-directory/external-identities/) <br>
 
 [Configure external collaboration settings](https://learn.microsoft.com/en-us/entra/external-id/external-collaboration-settings-configure) <br>
+[Doc Colaborar com convidados em um site do SharePoint](https://learn.microsoft.com/pt-br/training/modules/manage-accounts-licenses-microsoft-365/9-collaborate-with-guests-sharepoint-site) <br>
 [Adicionar fluxos de usuários de inscrição de autoatendimento para colaboração B2B](https://learn.microsoft.com/en-us/entra/external-id/self-service-sign-up-user-flow) <br>
 [Permitir ou bloquear colaboração B2B com organizações](https://learn.microsoft.com/en-us/entra/external-id/allow-deny-list) <br>
 [Configurar definições de acesso entre locatários para colaboração B2B](https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-settings-b2b-collaboration) <br>
