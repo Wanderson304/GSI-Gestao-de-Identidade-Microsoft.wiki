@@ -17,7 +17,14 @@ Associado a [Keycloak](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-
 3 - [Identity & Access Management-Learn LDAP, SAML, OAuth, OPENID](https://www.udemy.com/course/identity-access-management-learn-oauth-openidsaml-ldap/) <br>
 4 - [Use External Identity Providers (such as Facebook & Google) with Azure AD/Web Apps](https://www.youtube.com/watch?v=t6b5qBLls10) - OK <br>
 5 - [Identity Federation using Microsoft ADFS And Azure AD](https://www.udemy.com/course/identity-federation-using-microsoft-adfs-and-azure-ad/) - **TOP** <br>
+
 6 - [Plano de carreira do Administrador de Identidade e Acesso – Coleção oficial do Microsoft Learn](https://learn.microsoft.com/pt-br/collections/50nrt208gwzoxw) - [[ Oficial Microsoft ]]<br>
+
+6.1 [Treinamento 1](https://learn.microsoft.com/pt-br/training/paths/implement-identity-management-solution/) <br>
+6.2 [Treinamento 2](https://learn.microsoft.com/pt-br/training/paths/implement-authentication-access-management-solution/) <br>
+6.3 [Treinamento 3](https://learn.microsoft.com/pt-br/training/paths/implement-access-management-for-apps/) <br>
+6.4 [Treinamento 4](https://learn.microsoft.com/pt-br/training/paths/plan-implement-identity-governance-strategy/) <br>
+6.5 [Treinamento 5](https://learn.microsoft.com/pt-br/credentials/certifications/identity-and-access-administrator/?ns-enrollment-type=Collection&ns-enrollment-id=50nrt208gwzoxw&practice-assessment-type=certification) <br>
 
 Siga para o preparatório [ Administrador de identidade e acesso da Microsoft](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
