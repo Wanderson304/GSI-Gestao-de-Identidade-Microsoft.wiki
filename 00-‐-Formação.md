@@ -19,6 +19,8 @@ Associado a [Keycloak](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-
 5 - [Identity Federation using Microsoft ADFS And Azure AD](https://www.udemy.com/course/identity-federation-using-microsoft-adfs-and-azure-ad/) - **TOP** <br>
 6 - [Plano de carreira do Administrador de Identidade e Acesso – Coleção oficial do Microsoft Learn](https://learn.microsoft.com/pt-br/collections/50nrt208gwzoxw) - [[ Oficial Microsoft ]]<br>
 
+Siga para o preparatório [ Administrador de identidade e acesso da Microsoft](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+
 **Sing-On** <br>
 
 [SAML & Azure AD | Demo with Drop Box | Azure AD Gallery Application | Setup SAML authentication](https://www.youtube.com/watch?v=VBovU1JucO0&t=1s) - OK <br>
