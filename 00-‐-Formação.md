@@ -11,8 +11,8 @@ Associado a [Keycloak](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-
 1.0 - [Webinar - Gerenciamento de Identidade e Acesso Privilegiad](https://www.youtube.com/watch?v=CqvJcTvhCBw) - OK<br>
 1.2 - [Webinar - Gestão de Identidade & Perfilamento de Acesso](https://www.youtube.com/watch?v=EXcIST94JzI) - OK <br>
 2.2 - [Gerenciar identidades e a governança no Azure](https://docs.microsoft.com/pt-br/learn/paths/az-104-manage-identities-governance/) - OK  <br>
-2.3 - [Identity & Access Management - Azure Active Directory - 2020](https://learn.microsoft.com/pt-br/training/modules/understand-azure-active-directory/4-examine-azure-directory-service-cloud-apps) - ... <br>
-2.4 - [Manage identity and access in Microsoft 365](https://learn.microsoft.com/en-us/training/paths/explore-security-metrics-microsoft-365-defender/) <br>
+2.3 - [Identity & Access Management - Azure Active Directory - 2020](https://learn.microsoft.com/pt-br/training/modules/understand-azure-active-directory/4-examine-azure-directory-service-cloud-apps) - OK<br>
+2.4 - [Manage identity and access in Microsoft 365](https://learn.microsoft.com/en-us/training/paths/explore-security-metrics-microsoft-365-defender/) - ... <br>
 
 3 - [Identity & Access Management-Learn LDAP, SAML, OAuth, OPENID](https://www.udemy.com/course/identity-access-management-learn-oauth-openidsaml-ldap/) <br>
 4 - [Use External Identity Providers (such as Facebook & Google) with Azure AD/Web Apps](https://www.youtube.com/watch?v=t6b5qBLls10) - OK <br>
