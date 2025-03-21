@@ -26,7 +26,7 @@ Associado a [Keycloak](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-
 6.4 [Treinamento 4](https://learn.microsoft.com/pt-br/training/paths/plan-implement-identity-governance-strategy/) <br>
 6.5 [Treinamento 5](https://learn.microsoft.com/pt-br/credentials/certifications/identity-and-access-administrator/?ns-enrollment-type=Collection&ns-enrollment-id=50nrt208gwzoxw&practice-assessment-type=certification) <br>
 
-Siga para o preparatório [ Administrador de identidade e acesso da Microsoft](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+Siga para o preparatório [Administrador de identidade e acesso da Microsoft](https://github.com/Wanderson304/Azure-Seguranca/wiki/5.0---Certifica%C3%A7%C3%A3o) <br>
 
 **Sing-On** <br>
 
