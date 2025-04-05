@@ -7,6 +7,7 @@ Associado a [Azure AD Connect](https://github.com/Wanderson304/Azure-Geral/wiki/
 Associado a [Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.-0-Forma%C3%A7%C3%A3o---Office-365) <br>
 Associado a [Azure Entra ID](https://github.com/Wanderson304/Azure-Geral/wiki/Azure-Entra-ID) <br>
 Associado a [Keycloak](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Geral/wiki/Keycloak) <br>
+Associado a [Azure segurança](https://github.com/Wanderson304/Azure-Seguranca/wiki/1.0---Forma%C3%A7%C3%A3o) <br>
 
 1.0 - [Webinar - Gerenciamento de Identidade e Acesso Privilegiad](https://www.youtube.com/watch?v=CqvJcTvhCBw) - OK<br>
 1.2 - [Webinar - Gestão de Identidade & Perfilamento de Acesso](https://www.youtube.com/watch?v=EXcIST94JzI) - OK <br>
