@@ -17,14 +17,19 @@ Associado a [Keycloak](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-
 3 - [Identity & Access Management-Learn LDAP, SAML, OAuth, OPENID](https://www.udemy.com/course/identity-access-management-learn-oauth-openidsaml-ldap/) <br>
 4 - [Use External Identity Providers (such as Facebook & Google) with Azure AD/Web Apps](https://www.youtube.com/watch?v=t6b5qBLls10) - OK <br>
 5 - [Identity Federation using Microsoft ADFS And Azure AD](https://www.udemy.com/course/identity-federation-using-microsoft-adfs-and-azure-ad/) - **TOP** <br>
-6 - [Plano de carreira do Administrador de Identidade e Acesso – Coleção oficial do Microsoft Learn](https://learn.microsoft.com/pt-br/collections/50nrt208gwzoxw) - [[ Oficial Microsoft ]]<br>
+6 - [Como Realizar Revisões de Acesso com Eficiência no Microsoft Azure](https://www.youtube.com/watch?v=XM5rTX0BD4Q&t=10s) - [[TOP]] <br>
+7 - [Microsoft Entra ID: gerencie identidades em nuvem | Webinar MAPData](https://www.youtube.com/watch?v=sbo2qse4z7w) <br>
+8 - [Capacidades de gerenciamento de acesso, proteção e governança de identidade do Microsoft Entra ID](https://www.youtube.com/watch?v=Ya3WHQlaXhE) <br>
+9 - [Autenticando suas máquinas com usuários do Entra ID](https://www.youtube.com/watch?v=bTMf6uH2RDc) <br>
+10 - [Microsoft Entra ID – Como aumentar a segurança das aplicações com identidade gerenciada |Janeiro 25]() <br>
+11 - [Plano de carreira do Administrador de Identidade e Acesso – Coleção oficial do Microsoft Learn](https://learn.microsoft.com/pt-br/collections/50nrt208gwzoxw) - [[ Oficial Microsoft ]]<br>
 
-6.1 [Treinamento 1](https://learn.microsoft.com/pt-br/training/paths/implement-identity-management-solution/) <br>
-6.2 [Treinamento 2](https://learn.microsoft.com/pt-br/training/paths/implement-authentication-access-management-solution/) <br>
-6.3 [Treinamento 3](https://learn.microsoft.com/pt-br/training/paths/implement-access-management-for-apps/) <br>
-6.4 [Treinamento 4](https://learn.microsoft.com/pt-br/training/paths/plan-implement-identity-governance-strategy/) <br>
-6.5 [Treinamento 5](https://learn.microsoft.com/pt-br/credentials/certifications/identity-and-access-administrator/?ns-enrollment-type=Collection&ns-enrollment-id=50nrt208gwzoxw&practice-assessment-type=certification) <br>
-6.6 [Fortaleza Digital - Entra ID](https://hotmart.com/pt-br/marketplace/produtos/fortaleza-digital-entra-id/I98089915I) <br>
+11 .1 [Treinamento 1](https://learn.microsoft.com/pt-br/training/paths/implement-identity-management-solution/) <br>
+11 .2 [Treinamento 2](https://learn.microsoft.com/pt-br/training/paths/implement-authentication-access-management-solution/) <br>
+11 .3 [Treinamento 3](https://learn.microsoft.com/pt-br/training/paths/implement-access-management-for-apps/) <br>
+11 .4 [Treinamento 4](https://learn.microsoft.com/pt-br/training/paths/plan-implement-identity-governance-strategy/) <br>
+11 .5 [Treinamento 5](https://learn.microsoft.com/pt-br/credentials/certifications/identity-and-access-administrator/?ns-enrollment-type=Collection&ns-enrollment-id=50nrt208gwzoxw&practice-assessment-type=certification) <br>
+11 .6 [Fortaleza Digital - Entra ID](https://hotmart.com/pt-br/marketplace/produtos/fortaleza-digital-entra-id/I98089915I) <br>
 
 Siga para o preparatório [Administrador de identidade e acesso da Microsoft](https://github.com/Wanderson304/Azure-Seguranca/wiki/5.0---Certifica%C3%A7%C3%A3o) <br>
 
