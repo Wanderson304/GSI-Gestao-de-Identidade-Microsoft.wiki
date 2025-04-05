@@ -23,6 +23,7 @@ Associado a [Keycloak](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-
 9 - [Autenticando suas máquinas com usuários do Entra ID](https://www.youtube.com/watch?v=bTMf6uH2RDc) <br>
 10 - [Microsoft Entra ID – Como aumentar a segurança das aplicações com identidade gerenciada |Janeiro 25]() <br>
 11 - [Plano de carreira do Administrador de Identidade e Acesso – Coleção oficial do Microsoft Learn](https://learn.microsoft.com/pt-br/collections/50nrt208gwzoxw) - [[ Oficial Microsoft ]]<br>
+11 - [Como Realizar Revisões de Acesso com Eficiência no Microsoft Azure](https://www.youtube.com/watch?v=XM5rTX0BD4Q&t=10s) - [[TOP]]<br>
 
 11 .1 [Treinamento 1](https://learn.microsoft.com/pt-br/training/paths/implement-identity-management-solution/) <br>
 11 .2 [Treinamento 2](https://learn.microsoft.com/pt-br/training/paths/implement-authentication-access-management-solution/) <br>
