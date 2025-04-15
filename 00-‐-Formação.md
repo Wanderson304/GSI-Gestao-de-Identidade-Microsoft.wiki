@@ -26,6 +26,7 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/Microsoft-Purvie
 10 - [Microsoft Entra ID – Como aumentar a segurança das aplicações com identidade gerenciada |Janeiro 25](https://www.youtube.com/watch?v=6BR41PTSg00&t=110s) <br>
 11 - [Como Realizar Revisões de Acesso com Eficiência no Microsoft Azure](https://www.youtube.com/watch?v=XM5rTX0BD4Q&t=10s) - [[TOP]]<br>
 11.0 - [Acesso Condicional do Microsoft Entra na Prática](https://hotmart.com/pt-br/marketplace/produtos/acesso-condicional-do-microsoft-entra-na-pratica/P99055129X) <br>
+11.2 - [SC-300 - TFTEC](https://portal.tftecprime.com.br/m/lessons/programa-de-certificacao-sc300) <BR>
 
 11 .1 [Treinamento 1](https://learn.microsoft.com/pt-br/training/paths/implement-identity-management-solution/) <br>
 11 .2 [Treinamento 2](https://learn.microsoft.com/pt-br/training/paths/implement-authentication-access-management-solution/) <br>
