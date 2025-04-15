@@ -25,6 +25,7 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/Microsoft-Purvie
 9 - [Autenticando suas máquinas com usuários do Entra ID](https://www.youtube.com/watch?v=bTMf6uH2RDc) <br>
 10 - [Microsoft Entra ID – Como aumentar a segurança das aplicações com identidade gerenciada |Janeiro 25](https://www.youtube.com/watch?v=6BR41PTSg00&t=110s) <br>
 11 - [Como Realizar Revisões de Acesso com Eficiência no Microsoft Azure](https://www.youtube.com/watch?v=XM5rTX0BD4Q&t=10s) - [[TOP]]<br>
+11.0 - [Acesso Condicional do Microsoft Entra na Prática](https://hotmart.com/pt-br/marketplace/produtos/acesso-condicional-do-microsoft-entra-na-pratica/P99055129X) <br>
 
 11 .1 [Treinamento 1](https://learn.microsoft.com/pt-br/training/paths/implement-identity-management-solution/) <br>
 11 .2 [Treinamento 2](https://learn.microsoft.com/pt-br/training/paths/implement-authentication-access-management-solution/) <br>
@@ -32,7 +33,6 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/Microsoft-Purvie
 11 .4 [Treinamento 4](https://learn.microsoft.com/pt-br/training/paths/plan-implement-identity-governance-strategy/) <br>
 11 .5 [Treinamento 5](https://learn.microsoft.com/pt-br/credentials/certifications/identity-and-access-administrator/?ns-enrollment-type=Collection&ns-enrollment-id=50nrt208gwzoxw&practice-assessment-type=certification) <br>
 11 .6 [Fortaleza Digital - Entra ID](https://hotmart.com/pt-br/marketplace/produtos/fortaleza-digital-entra-id/I98089915I) <br>
-
 
 
 Siga para o preparatório [Administrador de identidade e acesso da Microsoft](https://github.com/Wanderson304/Azure-Seguranca/wiki/5.0---Certifica%C3%A7%C3%A3o) <br>
