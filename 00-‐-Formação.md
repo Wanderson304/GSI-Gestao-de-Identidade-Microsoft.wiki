@@ -2,6 +2,7 @@
 
 [Doc identidade e acesso Microaoft](https://learn.microsoft.com/pt-br/windows-server/identity/identity-and-access) <br>
 [Doc Autenticação do OpenID Connect com a ID do Microsoft Entra](https://learn.microsoft.com/pt-br/entra/architecture/auth-oidc) <br>
+[Doc Integração do Microsoft Entra SSO com a plataforma de treinamento](https://learn.microsoft.com/pt-pt/entra/identity/saas-apps/training-platform-tutorial) <br>
 
 Associado a [Azure AD Connect](https://github.com/Wanderson304/Azure-Geral/wiki/Azure-AD-Connect) <br>
 Associado a [Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.-0-Forma%C3%A7%C3%A3o---Office-365) <br>
