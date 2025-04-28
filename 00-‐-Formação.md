@@ -42,7 +42,7 @@ Siga para o preparatório [Administrador de identidade e acesso da Microsoft](ht
 
 [Doc Integração do Microsoft Entra SSO com a plataforma de treinamento](https://learn.microsoft.com/pt-pt/entra/identity/saas-apps/training-platform-tutorial) - [[TOP]]<br>
 
-Associado a [App Registration]() <br>
+Associado a [App Registration](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/1.0-%E2%80%90-Azure-APP-Registration) <br>
 
 [SAML & Azure AD | Demo with Drop Box | Azure AD Gallery Application | Setup SAML authentication](https://www.youtube.com/watch?v=VBovU1JucO0&t=1s) - OK <br>
 [Webinar Wednesday Azure AD Connect and Single Sign On Options](https://www.youtube.com/watch?v=MY2q0nDW3Fc) - OK <br>
