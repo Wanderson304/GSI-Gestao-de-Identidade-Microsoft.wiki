@@ -2,7 +2,7 @@
 
 [Doc identidade e acesso Microaoft](https://learn.microsoft.com/pt-br/windows-server/identity/identity-and-access) <br>
 [Doc Autenticação do OpenID Connect com a ID do Microsoft Entra](https://learn.microsoft.com/pt-br/entra/architecture/auth-oidc) <br>
-[Doc Integração do Microsoft Entra SSO com a plataforma de treinamento](https://learn.microsoft.com/pt-pt/entra/identity/saas-apps/training-platform-tutorial) <br>
+[Doc Integração do Microsoft Entra SSO com a plataforma de treinamento](https://learn.microsoft.com/pt-pt/entra/identity/saas-apps/training-platform-tutorial) - [[TOP]]<br>
 
 Associado a [Azure AD Connect](https://github.com/Wanderson304/Azure-Geral/wiki/Azure-AD-Connect) <br>
 Associado a [Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.-0-Forma%C3%A7%C3%A3o---Office-365) <br>
@@ -39,6 +39,10 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/Microsoft-Purvie
 Siga para o preparatório [Administrador de identidade e acesso da Microsoft](https://github.com/Wanderson304/Azure-Seguranca/wiki/5.0---Certifica%C3%A7%C3%A3o) <br>
 
 **Sing-On** <br>
+
+[Doc Integração do Microsoft Entra SSO com a plataforma de treinamento](https://learn.microsoft.com/pt-pt/entra/identity/saas-apps/training-platform-tutorial) - [[TOP]]<br>
+
+Associado a [App Registration]() <br>
 
 [SAML & Azure AD | Demo with Drop Box | Azure AD Gallery Application | Setup SAML authentication](https://www.youtube.com/watch?v=VBovU1JucO0&t=1s) - OK <br>
 [Webinar Wednesday Azure AD Connect and Single Sign On Options](https://www.youtube.com/watch?v=MY2q0nDW3Fc) - OK <br>
