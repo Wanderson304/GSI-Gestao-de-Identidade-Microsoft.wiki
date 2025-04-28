@@ -37,38 +37,3 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/Microsoft-Purvie
 
 
 Siga para o preparatório [Administrador de identidade e acesso da Microsoft](https://github.com/Wanderson304/Azure-Seguranca/wiki/5.0---Certifica%C3%A7%C3%A3o) <br>
-
-**Sing-On** <br>
-
-[Doc Integração do Microsoft Entra SSO com a plataforma de treinamento](https://learn.microsoft.com/pt-pt/entra/identity/saas-apps/training-platform-tutorial) - [[TOP]]<br>
-
-Associado a [App Registration](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/1.0-%E2%80%90-Azure-APP-Registration) <br>
-
-[SAML & Azure AD | Demo with Drop Box | Azure AD Gallery Application | Setup SAML authentication](https://www.youtube.com/watch?v=VBovU1JucO0&t=1s) - OK <br>
-[Webinar Wednesday Azure AD Connect and Single Sign On Options](https://www.youtube.com/watch?v=MY2q0nDW3Fc) - OK <br>
-[Azure Active Directory Seamless Single Sign-On with Salesforce](https://www.youtube.com/watch?v=sTBfRVSg82o) <br>
-[https://www.youtube.com/watch?v=3eMEDnWtgZw](https://www.youtube.com/watch?v=3eMEDnWtgZw) <br>
-[Configuring SSO with Microsoft Azure Active Directory](https://www.youtube.com/watch?v=rPaaRFw_-0Q) <br>
-[How to integrate applications with Azure Active Directory](https://www.youtube.com/watch?v=a3OOzqEh_Zw) <br>
-[How to Use Azure Active Directory with AWS SSO - AWS Online Tech Talks](https://www.youtube.com/watch?v=XW5amgAuRIo) <br>
-[SAML federation with Microsoft Azure Active Directory | IAM Federation with Azure Active Directory](https://www.youtube.com/watch?v=58kwGBeYAvI) <br>
-[How to Integrate Active Directory with AWS Using SAML 2.0 - SSO - Part 1](https://www.youtube.com/watch?v=rUyc2lDeE90&list=PLVOdqXbCs7bX80zJG-cDU21yN1klL9Qxm&index=4) <br>
-[Connect AWS SSO to an On-Premises Active Directory | AWS SSO - Part 2](https://www.youtube.com/watch?v=kSxHAuSD6ws&list=PLVOdqXbCs7bX80zJG-cDU21yN1klL9Qxm&index=9) <br>
-[Azure Active Directory with AWS SSO | AWS Single Sign-On - Part 3](https://www.youtube.com/watch?v=IktAr8sHlc4&list=PLVOdqXbCs7bX80zJG-cDU21yN1klL9Qxm&index=10) <br>
-
-[**Exemplo de SSO com Dekbee**](https://developers.deskbee.io/single-sign-on-sso/azure-ad) - [[TOP]]<br>
-
-**SAML**
-
-[Using External Identities with Azure AD and SAML for B2B Apps](https://www.youtube.com/watch?v=7waiCeg8AZ4) - **Top**<br>
-[How to troubleshoot SAML SSO with Azure Active Directory](https://www.youtube.com/watch?v=poQCJK0WPUk) <br>
-[How to Configure SAML with Microsoft Azure Active Directory within DX SaaS](https://www.youtube.com/watch?v=Xi5Kpgd4Ttg) <br>
-[SAML & Azure AD | Demo with Drop Box | Azure AD Gallery Application | Setup SAML authentication](https://www.youtube.com/watch?v=VBovU1JucO0) <br>
-
-
-**LDAP** <br>
-
-[Active Directory Integration with LDAP](https://www.youtube.com/watch?v=DQKvNpHBvO0) ... <br>
-[Servicenow Integration - LDAP Integration in ServiceNow (Step by Step Demonstration)](https://www.youtube.com/watch?v=abEcWfY3kPw) <br>
-[What is LDAP and Active Directory ? How LDAP works and what is the structure of LDAP/AD?](https://www.youtube.com/watch?v=0FwOcZNjjQA) <br>
-
