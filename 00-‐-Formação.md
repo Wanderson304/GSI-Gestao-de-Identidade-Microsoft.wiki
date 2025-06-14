@@ -16,9 +16,10 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/Microsoft-Purvie
 2.2 - [Gerenciar identidades e a governança no Azure](https://docs.microsoft.com/pt-br/learn/paths/az-104-manage-identities-governance/) - OK  <br>
 2.3 - [Identity & Access Management - Azure Active Directory - 2020](https://learn.microsoft.com/pt-br/training/modules/understand-azure-active-directory/4-examine-azure-directory-service-cloud-apps) - OK<br>
 2.4 - [Manage identity and access in Microsoft 365](https://learn.microsoft.com/en-us/training/paths/explore-security-metrics-microsoft-365-defender/) - ... <br>
-4 - [Microsoft Entra ID: gerencie identidades em nuvem | Webinar MAPData](https://www.youtube.com/watch?v=sbo2qse4z7w) - 30:00 <br>
+4.1 - [Microsoft Entra ID: gerencie identidades em nuvem | Webinar MAPData](https://www.youtube.com/watch?v=sbo2qse4z7w) - 30:00 <br>
+4.2 - [Fortaleza Digital - Entra ID](https://hotmart.com/pt-br/club/security-academy360/products/5088934?access_source=hub_home_product_card) - [BASE]] - ... <br>
 
-4 - [Use External Identity Providers (such as Facebook & Google) with Azure AD/Web Apps](https://www.youtube.com/watch?v=t6b5qBLls10) - OK <br>
+4.3 - [Use External Identity Providers (such as Facebook & Google) with Azure AD/Web Apps](https://www.youtube.com/watch?v=t6b5qBLls10) - OK <br>
 5 - [Identity Federation using Microsoft ADFS And Azure AD](https://www.udemy.com/course/identity-federation-using-microsoft-adfs-and-azure-ad/) - **TOP** <br>
 6 - [Como Realizar Revisões de Acesso com Eficiência no Microsoft Azure](https://www.youtube.com/watch?v=XM5rTX0BD4Q&t=10s) - [[TOP]] <br>
 8 - [Capacidades de gerenciamento de acesso, proteção e governança de identidade do Microsoft Entra ID](https://www.youtube.com/watch?v=Ya3WHQlaXhE) <br>
