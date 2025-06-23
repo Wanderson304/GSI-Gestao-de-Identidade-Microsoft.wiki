@@ -10,4 +10,5 @@ Associado a [IAM Gerenciamento de Acesso](https://github.com/Wanderson304/Azure-
 
 **Outros**
 
-[Permitir ou Prevenir proprietários da equipe adicione convidados](https://hotmart.com/pt-BR/club/aki-treinamentos/products/3834281/content/M7q65VonOx) <br>
+[Permitir ou Prevenir proprietários da equipe adicione convidados](https://hotmart.com/pt-BR/club/aki-treinamentos/products/3834281/content/M7q65VonOx) - [[TOP]] <br>
+[Permitir ou Prevenir proprietários crie Grupos no Office 365](https://hotmart.com/pt-BR/club/aki-treinamentos/products/3834281/content/R4jk25kdea?source=CLASS_MODULES_LIST) - [[TOP]] <br>
