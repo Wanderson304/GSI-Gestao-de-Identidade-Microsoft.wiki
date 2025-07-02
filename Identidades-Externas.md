@@ -11,3 +11,4 @@ Associado a [Sharepoint/Compartilhamento Externo](https://github.com/Wanderson30
 [Permitir ou bloquear colaboração B2B com organizações](https://learn.microsoft.com/en-us/entra/external-id/allow-deny-list) <br>
 [Configurar definições de acesso entre locatários para colaboração B2B](https://learn.microsoft.com/en-us/entra/external-id/cross-tenant-access-settings-b2b-collaboration) <br>
 [Gerenciar a colaboração externa no Azure AD](https://learn.microsoft.com/pt-br/training/modules/manage-access-for-external-users/05-manage-external-collaboration-azure-active-directory) <br>
+[Remover convidados](https://hotmart.com/pt-BR/club/aki-treinamentos/products/3834281/content/RO95vw5NOP) <br>
